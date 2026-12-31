@@ -11,6 +11,12 @@ Drop In/                          Sorted/
   audio001.caf                      Audio/SFX/Animals/SFX_Dog-Bark_001.caf
 ```
 
+## Download
+
+Get **ReelSort.zip** from the [latest release](https://github.com/CrazyDog559/ReelSort/releases/latest) and unzip it. It needs a Mac with Apple silicon and macOS 15 or later.
+
+The app isn't notarized by Apple, so the first time you open it, allow it in System Settings › Privacy & Security.
+
 ## Using it
 
 1. Open **ReelSort.app** and drag in your drop-in folder.
@@ -61,5 +67,3 @@ Needs Xcode 27 or later.
 ```
 
 This makes `ReelSort.app` in the project folder and `dist/ReelSort.zip`. Run the tests with `swift test`.
-
-The app isn't notarized by Apple. On another Mac, the first launch has to be allowed in System Settings › Privacy & Security.
